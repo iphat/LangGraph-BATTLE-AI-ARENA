@@ -1,0 +1,7 @@
+install -
+ npm i -D typescript tsx
+ npx tsc -init
+ 
+
+typescript  runs only in development phase
+
